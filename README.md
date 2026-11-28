@@ -20,7 +20,17 @@ on Google and being the name an AI assistant recommends.
 [X](https://x.com/lucasferrazseo) ·
 [Instagram](https://www.instagram.com/lucasferraztec/)
 
+### Learn more
+
+These pages are written in Brazilian Portuguese.
+
+- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (glossary entry, Lucas Ferraz SEO): what GEO is, how it differs from SEO and how citation by AI is measured.
+- [Blog](https://lucasferraz.com/blog/) (lucasferraz.com): articles that cross my own studies with public research on Google and AI assistants, always with figure, source and date.
+- [Estudos e dados](https://lucasferraz.com/estudos/) (lucasferraz.com): records of my research on how Google and AI assistants cite companies in Brazil, with method, main figure and open data.
+
 ---
+
+### Related repositories
 
 #### GEO and AI search
 
@@ -96,8 +106,8 @@ on Google and being the name an AI assistant recommends.
 | [privacy-policy-disclaimer-without-wordpress-plugin](https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin) | Cookie consent for WordPress in one file for functions.php, no plugin: LGPD, GDPR, CCPA/CPRA, Google Consent Mode v2, embed blocking and consent log |
 | [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin) | Planned WordPress plugin to automate repetitive maintenance tasks (no code yet) |
 
-Every repository has a README in English and in Brazilian Portuguese. Bug
-reports and suggestions are welcome through each repository's Issues.
+Every repository has a README in English, Brazilian Portuguese and Spanish.
+Bug reports and suggestions are welcome through each repository's Issues.
 
 For SEO, GEO or website projects, the way in is the agency,
 [Lucas Ferraz SEO](https://lucasferrazseo.com).
@@ -129,7 +139,13 @@ Google e ser o nome que um assistente de IA recomenda.
 [X](https://x.com/lucasferrazseo) ·
 [Instagram](https://www.instagram.com/lucasferraztec/)
 
-#### Repositórios por tema
+### Saiba mais
+
+- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (verbete do glossário da Lucas Ferraz SEO): o que é GEO, a diferença para o SEO e como medir a citação em IA.
+- [Blog](https://lucasferraz.com/blog/) (lucasferraz.com): textos que cruzam os meus estudos com pesquisas públicas sobre Google e IAs, sempre com número, fonte e data.
+- [Estudos e dados](https://lucasferraz.com/estudos/) (lucasferraz.com): registros das minhas pesquisas sobre como o Google e as IAs citam empresas no Brasil, com método, número principal e dados abertos.
+
+### Repositórios relacionados
 
 - **GEO e busca com IA.**
   [citability-lint](https://github.com/LucasFerrazSEO/citability-lint),
@@ -178,10 +194,104 @@ Google e ser o nome que um assistente de IA recomenda.
   [privacy-policy-disclaimer-without-wordpress-plugin](https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin) (consentimento de cookies com LGPD, GDPR, CCPA/CPRA e Consent Mode v2, sem plugin) e
   [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin) (plugin planejado, ainda sem código).
 
-Todo repositório tem README em inglês e em português do Brasil. Relatos de
-erro e sugestões são bem-vindos pelas Issues de cada repositório.
+Todo repositório tem README em inglês, em português do Brasil e em espanhol.
+Relatos de erro e sugestões são bem-vindos pelas Issues de cada repositório.
 
 Para projetos de SEO, GEO ou criação de sites, o caminho é a agência,
+[Lucas Ferraz SEO](https://lucasferrazseo.com).
+
+</details>
+
+<details>
+<summary><strong>Español</strong></summary>
+
+<br>
+
+### Lucas Ferraz
+
+Especialista en SEO, desarrollo de sitios web y Generative Engine
+Optimization, con sede en Belo Horizonte, Brasil. Trabajo profesionalmente
+con SEO desde 2007 y fundé [Lucas Ferraz SEO](https://lucasferrazseo.com),
+una agencia que atiende a empresas de todo Brasil. Mi trabajo tiene dos
+capas: ser encontrado en Google y ser el nombre que recomienda un asistente
+de IA.
+
+- Notas técnicas, estudios y registros de investigación en [lucasferraz.com](https://lucasferraz.com)
+- Autor de [*A Empresa que a IA Recomenda*](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (en portugués de Brasil, 2026, ISBN 978-65-02-23078-7)
+- Datos abiertos de mis estudios en [lucasferraz.com/estudos](https://lucasferraz.com/estudos/), bajo CC BY 4.0
+- Las herramientas de abajo son las mismas que uso en mis propias auditorías, publicadas tal como están
+
+**Enlaces.** [Sitio web](https://lucasferraz.com) ·
+[Blog](https://lucasferraz.com/blog/) ·
+[Prensa](https://lucasferraz.com/imprensa/) ·
+[Agencia](https://lucasferrazseo.com) ·
+[LinkedIn](https://www.linkedin.com/in/lucasferrazseo/) ·
+[YouTube](https://www.youtube.com/@lucasferrazseo) ·
+[X](https://x.com/lucasferrazseo) ·
+[Instagram](https://www.instagram.com/lucasferraztec/)
+
+### Más información
+
+Estas páginas están escritas en portugués de Brasil.
+
+- [O que é GEO (Generative Engine Optimization)?](https://lucasferrazseo.com/glossario/geo/) (entrada del glosario de Lucas Ferraz SEO): qué es GEO, en qué se diferencia del SEO y cómo se mide la citación por IA.
+- [Blog](https://lucasferraz.com/blog/) (lucasferraz.com): artículos que cruzan mis propios estudios con investigaciones públicas sobre Google y los asistentes de IA, siempre con cifra, fuente y fecha.
+- [Estudos e dados](https://lucasferraz.com/estudos/) (lucasferraz.com): registros de mis investigaciones sobre cómo Google y los asistentes de IA citan a empresas en Brasil, con método, cifra principal y datos abiertos.
+
+### Repositorios relacionados
+
+- **GEO y búsqueda con IA.**
+  [citability-lint](https://github.com/LucasFerrazSEO/citability-lint) (verificación mecánica de citabilidad de un texto: rango de longitud, aperturas vagas, números sin fuente, clichés de IA),
+  [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint) (comprueba si el primer párrafo de cada sección se sostiene solo cuando se extrae),
+  [ai-prose-patterns-pt](https://github.com/LucasFerrazSEO/ai-prose-patterns-pt) (señala seis construcciones estructurales comunes en textos en portugués de Brasil generados por máquina),
+  [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown) (muestra, en markdown, lo que un crawler de IA lee de una página sin JavaScript),
+  [llms-txt-lint](https://github.com/LucasFerrazSEO/llms-txt-lint) (valida la estructura de un archivo llms.txt),
+  [anti-citation-directives-check](https://github.com/LucasFerrazSEO/anti-citation-directives-check) (busca en el HTML nosnippet, max-snippet:0, noarchive y data-nosnippet),
+  [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list) (lista abierta y versionada de bots de IA, de búsqueda y de entrenamiento, con un verificador de robots.txt),
+  [ai-crawler-log-parser](https://github.com/LucasFerrazSEO/ai-crawler-log-parser) (encuentra y clasifica los accesos de bots de IA en los logs de acceso del servidor),
+  [citation-round-logger](https://github.com/LucasFerrazSEO/citation-round-logger) (registra rondas de citación en IA y calcula el share of voice de la marca),
+  [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check) (puntúa la preparación técnica de un sitio para la búsqueda con IA: llms.txt, bots de IA en robots.txt, schema de entidad, pruebas en el edge) y
+  [geo-lint-action](https://github.com/LucasFerrazSEO/geo-lint-action) (GitHub Action que ejecuta estas verificaciones de GEO en cada pull request).
+- **SEO técnico y datos estructurados.**
+  [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check) (valida la integridad del `@graph` de JSON-LD: `@id` duplicado, referencias sueltas, nodos aislados),
+  [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check) (compara las preguntas frecuentes visibles en el HTML con el JSON-LD de FAQPage),
+  [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld) (plantillas de JSON-LD por tipo de sitio: servicios locales y nacionales, e-commerce, blogs, noticias, SaaS, eventos, cursos, empleos y más),
+  [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint) (jerarquía de headings sin saltos de nivel y con un solo H1),
+  [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure) (estima el ancho del título y de la meta description en píxeles, no en caracteres),
+  [og-image-check](https://github.com/LucasFerrazSEO/og-image-check) (comprueba que el og:image de una URL existe e informa sus dimensiones reales),
+  [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report) (densidad de palabras clave y n-gramas más frecuentes para textos en portugués de Brasil),
+  [entity-sameas-check](https://github.com/LucasFerrazSEO/entity-sameas-check) (audita el sameAs de Organization y Person: perfiles caídos, verificación en Wikidata, coherencia de `@id`),
+  [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit) (crawler de enlaces internos: páginas huérfanas, profundidad de clic, enlaces repetidos por texto, anclas genéricas, nofollow),
+  [sitemap-similarity-check](https://github.com/LucasFerrazSEO/sitemap-similarity-check) (encuentra páginas casi duplicadas, secciones repetidas y títulos parecidos en un sitemap) y
+  [sitemap-lastmod-audit](https://github.com/LucasFerrazSEO/sitemap-lastmod-audit) (comprueba si las fechas lastmod del sitemap son reales o se generan en el build).
+- **Medición.**
+  [ab-test-significance](https://github.com/LucasFerrazSEO/ab-test-significance) (significancia estadística de una prueba A/B con una muestra pequeña),
+  [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder) (encuentra consultas de Search Console repartidas entre dos o más URL del mismo sitio) y
+  [ai-referrer-report](https://github.com/LucasFerrazSEO/ai-referrer-report) (sesiones y conversiones de GA4 que llegan desde asistentes de IA, solo por la fuente real).
+- **Investigación de SERP y de palabras clave.**
+  [serp-overlap](https://github.com/LucasFerrazSEO/serp-overlap) (compara las 10 primeras URL orgánicas de dos o más búsquedas para saber si una página puede atenderlas) y
+  [serp-dominant-type](https://github.com/LucasFerrazSEO/serp-dominant-type) (propone el tipo de página dominante en el top 10 de una búsqueda; heurística, para revisar a mano).
+- **Guías, listas y plantillas.**
+  [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization) (lista curada y verificada de fuentes primarias sobre GEO: documentación de crawlers de IA, estándares, artículos, herramientas y datasets),
+  [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools) (herramientas de SEO gratuitas y de código abierto por tarea, con licencia, última actividad y límites honestos),
+  [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists) (20 checklists verificables para crear y mantener un sitio web, del dominio y el hosting al lanzamiento, Cloudflare, seguridad, recuperación de un sitio hackeado y mantenimiento, cada ítem con prioridad, motivo y fuente primaria; en portugués de Brasil),
+  [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol) (protocolo abierto para medir la citación de marca en las superficies de búsqueda con IA: prompts, rondas, negativas, share of voice),
+  [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br) (plantillas de JSON-LD para empresas de servicios brasileñas: clínicas, derecho, contabilidad, inmobiliarias y más),
+  [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES) (taxonomías de productos, de blog, del Perfil de Empresa, de Google Ads, de Google Play y de la CNAE en inglés, portugués y español, con los mismos ID, mapeos a schema.org y listas de categorías de blog listas para usar) y
+  [a-empresa-que-a-ia-recomenda](https://github.com/LucasFerrazSEO/a-empresa-que-a-ia-recomenda) (materiales de apoyo de mi libro: checklists, llms.txt, robots.txt y JSON-LD de entidad, sin el texto del libro).
+- **API de IA.**
+  [llm-api-python](https://github.com/LucasFerrazSEO/llm-api-python) (scripts de Python listos para enviar un prompt y recibir la respuesta de 13 API de IA: ChatGPT, Claude, Gemini, Grok, Perplexity, DeepSeek, Mistral, Groq, OpenRouter, Qwen, Kimi, Maritaca y Ollama).
+- **WordPress.**
+  [wordpress-functions](https://github.com/LucasFerrazSEO/wordpress-functions) (snippets para el functions.php de un tema: limpieza, optimización de imágenes, reCAPTCHA v3 en el inicio de sesión),
+  [wordpress-security-tips](https://github.com/LucasFerrazSEO/wordpress-security-tips) (snippets de protección: functions.php, .htaccess y reglas de WAF de Cloudflare),
+  [privacy-policy-disclaimer-without-wordpress-plugin](https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin) (consentimiento de cookies para WordPress en un archivo para functions.php, sin plugin: LGPD, GDPR, CCPA/CPRA, Google Consent Mode v2, bloqueo de embeds y registro de consentimiento) y
+  [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin) (plugin de WordPress planificado para automatizar tareas repetitivas de mantenimiento; todavía sin código).
+
+Todos los repositorios tienen README en inglés, portugués de Brasil y
+español. Los informes de errores y las sugerencias son bienvenidos a través
+de los Issues de cada repositorio.
+
+Para proyectos de SEO, GEO o sitios web, la vía de entrada es la agencia,
 [Lucas Ferraz SEO](https://lucasferrazseo.com).
 
 </details>
