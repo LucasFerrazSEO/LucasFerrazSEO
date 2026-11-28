@@ -44,7 +44,7 @@ on Google and being the name an AI assistant recommends.
 |---|---|
 | [jsonld-graph-check](https://github.com/LucasFerrazSEO/jsonld-graph-check) | Validates JSON-LD `@graph` integrity: duplicate `@id`, dangling references, isolated nodes |
 | [faq-schema-parity-check](https://github.com/LucasFerrazSEO/faq-schema-parity-check) | Compares the visible FAQ in the HTML with the FAQPage JSON-LD |
-| [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld) | LocalBusiness JSON-LD template for structured data |
+| [structured-data-json-ld](https://github.com/LucasFerrazSEO/structured-data-json-ld) | JSON-LD templates by site type: local and national services, e-commerce, blogs, news, SaaS, events, courses, jobs and more |
 | [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint) | Heading hierarchy with no skipped levels and a single H1 |
 | [snippet-pixel-measure](https://github.com/LucasFerrazSEO/snippet-pixel-measure) | Estimates title and meta description width in pixels, not characters |
 | [og-image-check](https://github.com/LucasFerrazSEO/og-image-check) | Checks that a URL's og:image exists and reports its real dimensions |
