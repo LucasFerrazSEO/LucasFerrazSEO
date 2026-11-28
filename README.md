@@ -75,6 +75,7 @@ on Google and being the name an AI assistant recommends.
 |---|---|
 | [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization) | Curated, verified list of primary sources on GEO: AI crawler docs, standards, papers, tools and datasets |
 | [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools) | Free and open source SEO tools by task, with license, last activity and honest limits |
+| [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists) | 20 verifiable checklists for building and running a website, from domain and hosting to launch, Cloudflare, security, hacked site recovery and maintenance, each item with priority, reason and primary source (Brazilian Portuguese) |
 | [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol) | Open protocol to measure brand citation across AI search surfaces: prompts, rounds, refusals, share of voice |
 | [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br) | JSON-LD templates for Brazilian service businesses: clinics, law, accounting, real estate and more |
 | [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES) | Product, blog, Business Profile, Google Ads, Play and CNAE taxonomies in English, Portuguese and Spanish, with the same IDs, plus mappings to schema.org and ready-made blog category sets |
@@ -164,6 +165,7 @@ Google e ser o nome que um assistente de IA recomenda.
 - **Guias, listas e modelos.**
   [awesome-generative-engine-optimization](https://github.com/LucasFerrazSEO/awesome-generative-engine-optimization) (fontes primárias de GEO, verificadas),
   [free-open-source-seo-tools](https://github.com/LucasFerrazSEO/free-open-source-seo-tools) (ferramentas abertas de SEO por tarefa),
+  [website-seo-geo-checklists](https://github.com/LucasFerrazSEO/website-seo-geo-checklists) (20 checklists verificáveis para criar e manter sites, do domínio à manutenção de emergência, com prioridade, porquê e fonte primária em cada item),
   [geo-measurement-protocol](https://github.com/LucasFerrazSEO/geo-measurement-protocol) (protocolo de medição de citação por IA),
   [schema-org-templates-br](https://github.com/LucasFerrazSEO/schema-org-templates-br) (modelos de JSON-LD por segmento brasileiro),
   [Google-Taxonomies-EN-PT-ES](https://github.com/LucasFerrazSEO/Google-Taxonomies-EN-PT-ES) (taxonomias de produtos, de blog, do Perfil da Empresa, do Google Ads, do Google Play e da CNAE em português, inglês e espanhol, com mapeamento para schema.org e listas prontas de categorias de blog) e
