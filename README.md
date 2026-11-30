@@ -16,6 +16,7 @@ on Google and being the name an AI assistant recommends.
 [Press](https://lucasferraz.com/imprensa/) ·
 [Agency](https://lucasferrazseo.com) ·
 [LinkedIn](https://www.linkedin.com/in/lucasferrazseo/) ·
+[ORCID](https://orcid.org/0009-0004-1265-7226) ·
 [YouTube](https://www.youtube.com/@lucasferrazseo) ·
 [X](https://x.com/lucasferrazseo) ·
 [Instagram](https://www.instagram.com/lucasferraztec/)
@@ -136,6 +137,7 @@ Google e ser o nome que um assistente de IA recomenda.
 [Imprensa](https://lucasferraz.com/imprensa/) ·
 [Agência](https://lucasferrazseo.com) ·
 [LinkedIn](https://www.linkedin.com/in/lucasferrazseo/) ·
+[ORCID](https://orcid.org/0009-0004-1265-7226) ·
 [YouTube](https://www.youtube.com/@lucasferrazseo) ·
 [X](https://x.com/lucasferrazseo) ·
 [Instagram](https://www.instagram.com/lucasferraztec/)
@@ -228,6 +230,7 @@ de IA.
 [Prensa](https://lucasferraz.com/imprensa/) ·
 [Agencia](https://lucasferrazseo.com) ·
 [LinkedIn](https://www.linkedin.com/in/lucasferrazseo/) ·
+[ORCID](https://orcid.org/0009-0004-1265-7226) ·
 [YouTube](https://www.youtube.com/@lucasferrazseo) ·
 [X](https://x.com/lucasferrazseo) ·
 [Instagram](https://www.instagram.com/lucasferraztec/)
