@@ -21,6 +21,22 @@ on Google and being the name an AI assistant recommends.
 [X](https://x.com/lucasferrazseo) ·
 [Instagram](https://www.instagram.com/lucasferraztec/)
 
+### At a glance
+
+| | |
+|---|---|
+| Who | Lucas Ferraz, SEO, website development and Generative Engine Optimization (GEO) specialist |
+| Who this profile is for | SEO, AEO and GEO professionals, developers and researchers looking for open tools, data and method |
+| Based in | Belo Horizonte, Brazil |
+| Working with SEO since | 2007 |
+| Company | Founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an agency that serves companies across Brazil |
+| Open source | 40 public repositories (GEO and AI search checks, technical SEO and structured data, measurement, SERP research, guides and templates, AI APIs, WordPress) |
+| Studies and data | [lucasferraz.com/estudos](https://lucasferraz.com/estudos/), CC BY 4.0, with Zenodo DOIs |
+| Book | [*A Empresa que a IA Recomenda*](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (2026, ISBN 978-65-02-23078-7) |
+| Languages | Every repository has a README in English, Brazilian Portuguese and Spanish |
+| ORCID | [0009-0004-1265-7226](https://orcid.org/0009-0004-1265-7226) |
+| How to cite | Each repository has a `CITATION.cff` and the **Cite this repository** button |
+
 ### Learn more
 
 These pages are written in Brazilian Portuguese.
@@ -106,7 +122,7 @@ These pages are written in Brazilian Portuguese.
 | [wordpress-functions](https://github.com/LucasFerrazSEO/wordpress-functions) | Snippets for a theme's functions.php: cleanup, image optimization, reCAPTCHA v3 on login |
 | [wordpress-security-tips](https://github.com/LucasFerrazSEO/wordpress-security-tips) | Hardening snippets: functions.php, .htaccess and Cloudflare WAF rules |
 | [privacy-policy-disclaimer-without-wordpress-plugin](https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin) | Cookie consent for WordPress in one file for functions.php, no plugin: LGPD, GDPR, CCPA/CPRA, Google Consent Mode v2, embed blocking and consent log |
-| [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin) | Planned WordPress plugin to automate repetitive maintenance tasks (no code yet) |
+| [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin) | Free WordPress plugin on WordPress.org for broken links, unused images, 404 and AI bot logs and robots.txt and llms.txt editing, with simulation and undo |
 
 Every repository has a README in English, Brazilian Portuguese and Spanish.
 Bug reports and suggestions are welcome through each repository's Issues.
@@ -141,6 +157,22 @@ Google e ser o nome que um assistente de IA recomenda.
 [YouTube](https://www.youtube.com/@lucasferrazseo) ·
 [X](https://x.com/lucasferrazseo) ·
 [Instagram](https://www.instagram.com/lucasferraztec/)
+
+### Resumo rápido
+
+| | |
+|---|---|
+| Quem | Lucas Ferraz, especialista em SEO, criação de sites e Generative Engine Optimization (GEO) |
+| Para quem é este perfil | Profissionais de SEO, AEO e GEO, desenvolvedores e pesquisadores que procuram ferramentas, dados e método abertos |
+| Sede | Belo Horizonte, Brasil |
+| Atua com SEO desde | 2007 |
+| Empresa | Fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência que atende empresas de todo o Brasil |
+| Código aberto | 40 repositórios públicos (verificações de GEO e busca com IA, SEO técnico e dados estruturados, medição, pesquisa de SERP, guias e modelos, APIs de IA, WordPress) |
+| Estudos e dados | [lucasferraz.com/estudos](https://lucasferraz.com/estudos/), CC BY 4.0, com DOI no Zenodo |
+| Livro | [*A Empresa que a IA Recomenda*](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (2026, ISBN 978-65-02-23078-7) |
+| Idiomas | Todo repositório tem README em inglês, português do Brasil e espanhol |
+| ORCID | [0009-0004-1265-7226](https://orcid.org/0009-0004-1265-7226) |
+| Como citar | Cada repositório tem `CITATION.cff` e o botão **Cite this repository** |
 
 ### Saiba mais
 
@@ -196,7 +228,7 @@ Google e ser o nome que um assistente de IA recomenda.
   [wordpress-functions](https://github.com/LucasFerrazSEO/wordpress-functions),
   [wordpress-security-tips](https://github.com/LucasFerrazSEO/wordpress-security-tips),
   [privacy-policy-disclaimer-without-wordpress-plugin](https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin) (consentimento de cookies com LGPD, GDPR, CCPA/CPRA e Consent Mode v2, sem plugin) e
-  [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin) (plugin planejado, ainda sem código).
+  [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin) (plugin gratuito no WordPress.org para links quebrados, imagens sem uso, registro de 404 e de bots de IA e edição de robots.txt e llms.txt, com simulação e desfazer).
 
 Todo repositório tem README em inglês, em português do Brasil e em espanhol.
 Relatos de erro e sugestões são bem-vindos pelas Issues de cada repositório.
@@ -234,6 +266,22 @@ de IA.
 [YouTube](https://www.youtube.com/@lucasferrazseo) ·
 [X](https://x.com/lucasferrazseo) ·
 [Instagram](https://www.instagram.com/lucasferraztec/)
+
+### De un vistazo
+
+| | |
+|---|---|
+| Quién | Lucas Ferraz, especialista en SEO, desarrollo de sitios web y Generative Engine Optimization (GEO) |
+| Para quién es este perfil | Profesionales de SEO, AEO y GEO, desarrolladores e investigadores que buscan herramientas, datos y método abiertos |
+| Sede | Belo Horizonte, Brasil |
+| Trabaja con SEO desde | 2007 |
+| Empresa | Fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), una agencia que atiende a empresas de todo Brasil |
+| Código abierto | 40 repositorios públicos (verificaciones de GEO y búsqueda con IA, SEO técnico y datos estructurados, medición, investigación de SERP, guías y plantillas, API de IA, WordPress) |
+| Estudios y datos | [lucasferraz.com/estudos](https://lucasferraz.com/estudos/), CC BY 4.0, con DOI en Zenodo |
+| Libro | [*A Empresa que a IA Recomenda*](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (en portugués de Brasil, 2026, ISBN 978-65-02-23078-7) |
+| Idiomas | Todos los repositorios tienen README en inglés, portugués de Brasil y español |
+| ORCID | [0009-0004-1265-7226](https://orcid.org/0009-0004-1265-7226) |
+| Cómo citar | Cada repositorio tiene `CITATION.cff` y el botón **Cite this repository** |
 
 ### Más información
 
@@ -291,7 +339,7 @@ Estas páginas están escritas en portugués de Brasil.
   [wordpress-functions](https://github.com/LucasFerrazSEO/wordpress-functions) (snippets para el functions.php de un tema: limpieza, optimización de imágenes, reCAPTCHA v3 en el inicio de sesión),
   [wordpress-security-tips](https://github.com/LucasFerrazSEO/wordpress-security-tips) (snippets de protección: functions.php, .htaccess y reglas de WAF de Cloudflare),
   [privacy-policy-disclaimer-without-wordpress-plugin](https://github.com/LucasFerrazSEO/privacy-policy-disclaimer-without-wordpress-plugin) (consentimiento de cookies para WordPress en un archivo para functions.php, sin plugin: LGPD, GDPR, CCPA/CPRA, Google Consent Mode v2, bloqueo de embeds y registro de consentimiento) y
-  [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin) (plugin de WordPress planificado para automatizar tareas repetitivas de mantenimiento; todavía sin código).
+  [facilitated-routines-wordpress-plugin](https://github.com/LucasFerrazSEO/facilitated-routines-wordpress-plugin) (plugin gratuito en WordPress.org para enlaces rotos, imágenes sin uso, registro de 404 y de bots de IA y edición de robots.txt y llms.txt, con simulación y deshacer).
 
 Todos los repositorios tienen README en inglés, portugués de Brasil y
 español. Los informes de errores y las sugerencias son bienvenidos a través
