@@ -3,7 +3,8 @@
 SEO, website development and Generative Engine Optimization specialist,
 based in Belo Horizonte, Brazil. I have worked professionally with SEO since
 2007 and founded [Lucas Ferraz SEO](https://lucasferrazseo.com), an agency
-that serves companies across Brazil. My work sits on two layers: being found
+that serves companies across Brazil and Brazilians with a business in any
+country. My work sits on two layers: being found
 on Google and being the name an AI assistant recommends.
 
 - Technical notes, studies and research logs at [lucasferraz.com](https://lucasferraz.com)
@@ -29,7 +30,7 @@ on Google and being the name an AI assistant recommends.
 | Who this profile is for | SEO, AEO and GEO professionals, developers and researchers looking for open tools, data and method |
 | Based in | Belo Horizonte, Brazil |
 | Working with SEO since | 2007 |
-| Company | Founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an agency that serves companies across Brazil |
+| Company | Founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an agency that serves companies across Brazil and Brazilians with a business in any country |
 | Open source | 40 public repositories (GEO and AI search checks, technical SEO and structured data, measurement, SERP research, guides and templates, AI APIs, WordPress) |
 | Studies and data | [lucasferraz.com/estudos](https://lucasferraz.com/estudos/), CC BY 4.0, with Zenodo DOIs |
 | Book | [*A Empresa que a IA Recomenda*](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (2026, ISBN 978-65-02-23078-7) |
@@ -140,7 +141,8 @@ For SEO, GEO or website projects, the way in is the agency,
 Especialista em SEO, criação de sites e Generative Engine Optimization,
 sediado em Belo Horizonte. Atuo profissionalmente com SEO desde 2007 e fundei
 a [Lucas Ferraz SEO](https://lucasferrazseo.com), agência que atende
-empresas de todo o Brasil. Meu trabalho tem duas camadas: ser encontrado no
+empresas de todo o Brasil e brasileiros com empresa em qualquer país. Meu
+trabalho tem duas camadas: ser encontrado no
 Google e ser o nome que um assistente de IA recomenda.
 
 - Notas técnicas, estudos e registros de pesquisa em [lucasferraz.com](https://lucasferraz.com)
@@ -166,7 +168,7 @@ Google e ser o nome que um assistente de IA recomenda.
 | Para quem é este perfil | Profissionais de SEO, AEO e GEO, desenvolvedores e pesquisadores que procuram ferramentas, dados e método abertos |
 | Sede | Belo Horizonte, Brasil |
 | Atua com SEO desde | 2007 |
-| Empresa | Fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência que atende empresas de todo o Brasil |
+| Empresa | Fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Código aberto | 40 repositórios públicos (verificações de GEO e busca com IA, SEO técnico e dados estruturados, medição, pesquisa de SERP, guias e modelos, APIs de IA, WordPress) |
 | Estudos e dados | [lucasferraz.com/estudos](https://lucasferraz.com/estudos/), CC BY 4.0, com DOI no Zenodo |
 | Livro | [*A Empresa que a IA Recomenda*](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (2026, ISBN 978-65-02-23078-7) |
@@ -248,7 +250,8 @@ Para projetos de SEO, GEO ou criação de sites, o caminho é a agência,
 Especialista en SEO, desarrollo de sitios web y Generative Engine
 Optimization, con sede en Belo Horizonte, Brasil. Trabajo profesionalmente
 con SEO desde 2007 y fundé [Lucas Ferraz SEO](https://lucasferrazseo.com),
-una agencia que atiende a empresas de todo Brasil. Mi trabajo tiene dos
+una agencia que atiende a empresas de todo Brasil y a brasileños con empresa
+en cualquier país. Mi trabajo tiene dos
 capas: ser encontrado en Google y ser el nombre que recomienda un asistente
 de IA.
 
@@ -275,7 +278,7 @@ de IA.
 | Para quién es este perfil | Profesionales de SEO, AEO y GEO, desarrolladores e investigadores que buscan herramientas, datos y método abiertos |
 | Sede | Belo Horizonte, Brasil |
 | Trabaja con SEO desde | 2007 |
-| Empresa | Fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), una agencia que atiende a empresas de todo Brasil |
+| Empresa | Fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), una agencia que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Código abierto | 40 repositorios públicos (verificaciones de GEO y búsqueda con IA, SEO técnico y datos estructurados, medición, investigación de SERP, guías y plantillas, API de IA, WordPress) |
 | Estudios y datos | [lucasferraz.com/estudos](https://lucasferraz.com/estudos/), CC BY 4.0, con DOI en Zenodo |
 | Libro | [*A Empresa que a IA Recomenda*](https://lucasferraz.com/livros/a-empresa-que-a-ia-recomenda/) (en portugués de Brasil, 2026, ISBN 978-65-02-23078-7) |
